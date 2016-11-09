@@ -11,6 +11,9 @@
 ## Principle
 
 With this library, you could be able to construct network visualisation with animated particles.
+You could match the attribute of your network on the attributes of your particles. 
+
+## Attributes
 
 Listed attributes that you could control on particles :
 * Speed
