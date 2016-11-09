@@ -1,1 +1,1 @@
-gallerie
+> [Wiki](Home) ▸ **Gallery**
