@@ -8,3 +8,16 @@
 * [Introduction](https://bl.ocks.org/HugoRomat/9faed3512f1aef981cd178b5a30754bc)
 * [Introduction](https://bl.ocks.org/HugoRomat/9faed3512f1aef981cd178b5a30754bc)
 
+## Principle
+
+With this library, you could be able to construct network visualisation with animated particles.
+
+Listed attributes that you could control on particles :
+* Speed
+* Size
+* Color
+* Frequency of apparition
+* Temporal distribution
+* Form
+* Opacity
+* Wiggling
