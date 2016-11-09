@@ -3,5 +3,5 @@
 
 ## Resources
 
-* [Introduction](http://d3js.org/)
+* [Introduction](https://bl.ocks.org/HugoRomat/9faed3512f1aef981cd178b5a30754bc)
 
