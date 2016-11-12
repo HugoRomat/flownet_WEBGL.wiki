@@ -27,6 +27,13 @@ Listed attributes that you could control on particles :
 
 ## Nodes
 
+```javascript
+.nodes_mapping("color", "blue")
+.nodes_mapping("label", function(d, i) {return d.city;})
+.nodes_mapping("size",  function(d, i) {return d.id;})
+.nodes_mapping("x", function(d, i) {return proj([d.long,d.lat])[0];})
+.nodes_mapping("y", function(d, i) {return proj([d.long,d.lat])[1]; })
+```
 
 
 ## Links
