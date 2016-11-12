@@ -29,6 +29,12 @@ Listed attributes that you could control on particles :
 
 ## Creating Graph
 
+First of all, you need to create a container in your html : 
+```html
+<div id="visFrame"></div>
+
+```
+
 To create a graph, you need to load your data with any tools you want.
 Personally, I have used d3.js and networkcube.
 
