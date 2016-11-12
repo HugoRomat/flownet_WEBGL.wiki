@@ -25,6 +25,37 @@ Listed attributes that you could control on particles :
 * Opacity
 * Wiggling
 
+## Creating Graph
+
+To create a graph, you need to load your data with any tools you want.
+Personally, I have used d3.js and networkcube.
+
+```javascript
+ d3.json("data.json", function(json) {
+}
+```
+
+Then in this function you have to add : 
+
+```javascript
+var app = Sparkiz.force("#visFrame", 800,500,"#a6cee3")
+          .nodes(json.nodes)
+          .links(json.links)
+
+          .create()
+```
+To create the visualisation (background, size of the canvas) and attach it to an element of the page.
+```javascript
+var app = Sparkiz.force("#visFrame", 800,500,"#a6cee3")
+```
+
+It takes your nodes and links to compute the network. 
+ ```javascript
+var app = Sparkiz.force("#visFrame", 800,500,"#a6cee3")
+          .nodes(json.nodes)
+          .links(json.links)
+```
+
 ## Nodes
 
 ```javascript
