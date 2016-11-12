@@ -56,7 +56,11 @@ var app = Sparkiz.force("#visFrame", 800,500,"#a6cee3")
              .create()
 
 ```
-
+At the end of your script, you need to "start" the network. 
+And it will take in count of all you changes you have made on links, nodes and particles.
+```javascript
+.start(1000);
+```
 ## Nodes
 
 ```javascript
