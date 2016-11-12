@@ -82,4 +82,6 @@ var app = Sparkiz.force("#visFrame", 800,500,"#a6cee3")
 .particle_mapping("frequency_pattern", function(d, i) {return d.frequency_pattern; })
 .particle_mapping("temporal_distribution", function(d, i) {return d.temporal; })
 .particle_mapping("velocity", function(d, i) {return d.speed; })
+ .particle_mapping("texture", "images/rectangle_texture.png")
+
 ```
