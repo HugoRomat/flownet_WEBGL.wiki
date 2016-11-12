@@ -31,12 +31,23 @@ Listed attributes that you could control on particles :
 .nodes_mapping("color", "blue")
 .nodes_mapping("label", function(d, i) {return d.city;})
 .nodes_mapping("size",  function(d, i) {return d.id;})
-.nodes_mapping("x", function(d, i) {return proj([d.long,d.lat])[0];})
-.nodes_mapping("y", function(d, i) {return proj([d.long,d.lat])[1]; })
+.nodes_mapping("x", function(d, i) {return d.lat;})
+.nodes_mapping("y", function(d, i) {return d.long; })
 ```
 
-
 ## Links
-
+```javascript
+.links_mapping("color", "white")
+.links_mapping("size", 3)
+```
 
 ## Particles
+
+```javascript
+.particle_mapping("wiggling",5)
+.particle_mapping("color", function(d, i) {return color_scale(d.speed); })
+.particle_mapping("size", function(d, i) {return d.speed * 10; })
+.particle_mapping("frequency_pattern", function(d, i) {return d.frequency_pattern; })
+.particle_mapping("temporal_distribution", function(d, i) {return d.temporal; })
+.particle_mapping("velocity", function(d, i) {return d.speed; })
+```
