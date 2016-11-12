@@ -1,4 +1,4 @@
-**ParticleVis** (**ParticleVis.js**) is a JavaScript library for visualizing data using particles flow. 
+**Sparkiz** (**Sparkiz.js**) is a JavaScript library for visualizing data using particles flow. 
 
 
 ## Resources
@@ -11,7 +11,9 @@
 ## Principle
 
 With this library, you could be able to construct network visualisation with animated particles.
-You could match the attribute of your network on the attributes of your particles. 
+You could match the attribute of your network on the attributes of your particles.
+
+You could also change the attribute of links and nodes.
 
 ## Attributes
 
