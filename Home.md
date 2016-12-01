@@ -108,8 +108,8 @@ Interactions with the network is possible :
 To enable interaction, just add what you want to do : 
 
 ```javascript
-.network("pan",function(d, i) {return ; })
-.network("zoom",function(d, i) {return ; })
+.network("pan", "true")
+.network("zoom","true")
 
 ```
 
