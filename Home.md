@@ -77,6 +77,7 @@ And it will take in count of all you changes you have made on links, nodes and p
 .nodes_mapping("size",  function(d, i) {return d.id;})
 .nodes_mapping("x", function(d, i) {return d.lat;})
 .nodes_mapping("y", function(d, i) {return d.long; })
+.nodes_mapping("image", function(d, i) {return "images/" + d.label + ".jpg"; })
 ```
 
 ## Links
@@ -94,6 +95,6 @@ And it will take in count of all you changes you have made on links, nodes and p
 .particle_mapping("frequency_pattern", function(d, i) {return d.frequency_pattern; })
 .particle_mapping("temporal_distribution", function(d, i) {return d.temporal; })
 .particle_mapping("velocity", function(d, i) {return d.speed; })
- .particle_mapping("texture", "images/rectangle_texture.png")
+.particle_mapping("texture", "images/rectangle_texture.png")
 
 ```
