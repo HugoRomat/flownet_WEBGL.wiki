@@ -44,7 +44,7 @@ d3.json("data.json", function(json) {
 ```
 
 
-To create the visualisation (background, size of the canvas) and attach it to an element of the page.
+To create the visualisation (element to append the visualization, width and height of the canvas, background of canvas) and attach it to an element of the page.
 ```javascript
 var app = Sparkiz.force("#visFrame", 800,500,"#a6cee3")
 ```
@@ -97,4 +97,34 @@ And it will take in count of all you changes you have made on links, nodes and p
 .particle_mapping("velocity", function(d, i) {return d.speed; })
 .particle_mapping("texture", "images/rectangle_texture.png")
 
+```
+
+## Interaction
+
+Interactions with the network is possible : 
+* Pan
+* Zoom
+
+To enable interaction, just add what you want to do : 
+
+```javascript
+.network("pan",function(d, i) {return ; })
+.network("zoom",function(d, i) {return ; })
+
+```
+
+Interactions with the link and nodes are possible : 
+* Drag & Drop
+* Click on node
+* Click on link
+
+To enable interaction, just add what you want to do : 
+
+```javascript
+.nodes("click",function(d, i) {return ; })
+.nodes("hover",function(d, i) {return ; })
+.nodes("dragdrop", function(d, i) {return ; }))
+
+.links("click",function(d, i) {return ; })
+.links("hover",function(d, i) {return ; })
 ```
