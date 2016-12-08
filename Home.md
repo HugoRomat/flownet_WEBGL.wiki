@@ -100,6 +100,7 @@ And it will take in count of all you changes you have made on links, nodes and p
 .particle_mapping("size", function(d, i) {return d.speed * 10; })
 .particle_mapping("frequency_pattern", function(d, i) {return d.frequency_pattern; })
 .particle_mapping("temporal_distribution", function(d, i) {return d.temporal; })
+.particle_mapping("spatial_distribution", function(d, i) {return d.spatial; })
 .particle_mapping("velocity", function(d, i) {return d.speed; })
 .particle_mapping("texture", "images/rectangle_texture.png")
 
