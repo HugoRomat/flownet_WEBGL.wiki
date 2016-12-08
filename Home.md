@@ -85,6 +85,12 @@ And it will take in count of all you changes you have made on links, nodes and p
 .links_mapping("color", "white")
 .links_mapping("size", 3)
 ```
+## Roads
+
+```javascript
+.roads_mapping("opacity", 1)
+.roads_mapping("color", "#66c2a5")
+```
 
 ## Particles
 
@@ -104,14 +110,19 @@ And it will take in count of all you changes you have made on links, nodes and p
 Interactions with the network is possible : 
 * Pan
 * Zoom
+* Play - Stop Animation
 
 To enable interaction, just add what you want to do : 
 
 ```javascript
 .network("pan", "true")
 .network("zoom","true")
-
 ```
+To add buttons to control the animation : 
+```javascript
+.controls(true)
+```
+
 
 Interactions with the link and nodes are possible : 
 * Drag & Drop
