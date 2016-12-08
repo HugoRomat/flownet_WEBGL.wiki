@@ -4,7 +4,9 @@
 ## Visual Index
 
 <table>
+
     <tr valign="top">
-        <td width="25%">Box Plots<br><a href="https://bl.ocks.org/HugoRomat/9faed3512f1aef981cd178b5a30754bc"><img width="133" src="http://d3js.org/ex/box.png"></a></td>
+        <td width="25%">Box Plots<br><a href=""><img width="133" src="https://github.com/HugoRomat/Sparkiz/blob/master/Image_Example/change_texture.png"></a></td>
+
     </tr>
 </table>
