@@ -114,7 +114,7 @@ More generally :
 ```javascript
 .particle_mapping("color_n", 'blue')
 ```
-Where n is the edges number
+Where n is the gate number so from 0 to 10.
 
 ## Interaction
 
