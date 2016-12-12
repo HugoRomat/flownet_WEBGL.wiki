@@ -22,4 +22,10 @@
         <td width="25%">Tree Layout<br><a href=""><img width="200" src="https://github.com/HugoRomat/Sparkiz/blob/master/Image_Example/trre.png"></a></td>
     </tr>
 
+    <tr valign="top">
+        <td width="25%">Gates Size <br><a href=""><img width="200" src="https://github.com/HugoRomat/Sparkiz/blob/master/Image_Example/gates_size.png"></a></td>
+        <td width="25%">Gates Color <br><a href=""><img width="200" src="https://github.com/HugoRomat/Sparkiz/blob/master/Image_Example/gates_color.png"></a></td>
+        <td width="25%">Gates Color_Size <br><a href=""><img width="200" src="https://github.com/HugoRomat/Sparkiz/blob/master/Image_Example/gates_color_size_manyRoads.png"></a></td>
+    </tr>
+
 </table>
