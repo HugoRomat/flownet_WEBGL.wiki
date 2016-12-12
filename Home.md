@@ -104,17 +104,20 @@ And it will take in count of all you changes you have made on links, nodes and p
 .particle_mapping("texture", "images/rectangle_texture.png")
 ```
 
-Another feature is you could have gate along the link, which change the properties of the particule. 
-Basically, we have defined 10 gates per edges. 
-In order to change the color on the gate 0 : 
+Another feature is that you could have gates along the link. A gate change the properties of the particule (size, color, ...) 
+
+Basically, we have defined 10 gates per edges, spaced with equal distance. 
+In order to change the color/size on the gate 0 : 
 ```javascript
 .particle_mapping("color_0", 'blue')
+.particle_mapping("size_0", 0)
 ```
 More generally :
 ```javascript
 .particle_mapping("color_n", 'blue')
+.particle_mapping("size_n", 10)
 ```
-Where n is the gate number so from 0 to 10.
+Where n is the gate number, so from 0 to 10.
 
 ## Interaction
 
@@ -139,6 +142,8 @@ Interactions with the link and nodes are possible :
 * Click on node
 * Click on link
 
+
+//////// DOESN'T WORK RIGHT NOW ////////////
 To enable interaction, just add what you want to do : 
 
 ```javascript
