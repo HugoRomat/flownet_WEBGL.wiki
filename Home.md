@@ -102,8 +102,19 @@ And it will take in count of all you changes you have made on links, nodes and p
 .particle_mapping("spatial_distribution", function(d, i) {return d.spatial; })
 .particle_mapping("velocity", function(d, i) {return d.speed; })
 .particle_mapping("texture", "images/rectangle_texture.png")
-
 ```
+
+Another feature is you could have gate along the link, which change the properties of the particule. 
+Basically, we have defined 10 gates per edges. 
+In order to change the color on the gate 0 : 
+```javascript
+.particle_mapping("color_0", 'blue')
+```
+More generally :
+```javascript
+.particle_mapping("color_n", 'blue')
+```
+Where n is the edges number
 
 ## Interaction
 
@@ -115,8 +126,7 @@ Interactions with the network is possible :
 To enable interaction, just add what you want to do : 
 
 ```javascript
-.network("pan", "true")
-.network("zoom","true")
+.zoom(true)
 ```
 To add buttons to control the animation : 
 ```javascript
