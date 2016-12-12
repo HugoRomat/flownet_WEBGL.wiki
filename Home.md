@@ -112,8 +112,12 @@ This measure determine the frequency when every cycle of particle is launch.
 #### Temporal Distribution
 
 This measure determine the delay with which the particule will be send.
-You have to enter an Array (```javascript freq = [0.0,0.25,0.5,0.75]``` ) where every number correspond to a particule in every cycle. 
-Example : If you chose a frequency of 2s. The temporal distribution of ```javascript freq ``` will be [0sec, 0.5sec, 1sec, 1.5sec].
+You have to enter an Array (```freq = [0.0,0.25,0.5,0.75]``` ) where every number correspond to a particule in every cycle. 
+
+Example : If you chose a frequency of 2s. 
+
+Basically, it will be ```freq * 0.2 = [0.0,0.25,0.5,0.75] * 0.2 ```
+The temporal distribution of ```freq ``` will be [0sec, 0.5sec, 1sec, 1.5sec].
 
 
 Another feature is that you could have gates along the link. A gate change the properties of the particule (size, color, ...) 
