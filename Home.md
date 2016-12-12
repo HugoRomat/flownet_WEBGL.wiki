@@ -2,7 +2,7 @@
 
 
 ## Resources
-### Resources
+
 
 * [Introduction](https://bl.ocks.org/HugoRomat/9faed3512f1aef981cd178b5a30754bc)
 * [First Network](/HugoRomat/Sparkiz/wiki/First-Network)
@@ -104,6 +104,11 @@ And it will take in count of all you changes you have made on links, nodes and p
 .particle_mapping("velocity", function(d, i) {return d.speed; })
 .particle_mapping("texture", "images/rectangle_texture.png")
 ```
+#### Temporal Distribution
+
+This measure determine the delay with which the particule will be send.
+You have to enter an Array ( [0.0,0.2,0.3,0.4] ) where every number correspond to a particule in every cycle. 
+
 
 Another feature is that you could have gates along the link. A gate change the properties of the particule (size, color, ...) 
 
