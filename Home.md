@@ -104,10 +104,16 @@ And it will take in count of all you changes you have made on links, nodes and p
 .particle_mapping("velocity", function(d, i) {return d.speed; })
 .particle_mapping("texture", "images/rectangle_texture.png")
 ```
+
+#### Frequency
+
+This measure determine the frequency when every cycle of particle is launch. 
+
 #### Temporal Distribution
 
 This measure determine the delay with which the particule will be send.
-You have to enter an Array ( [0.0,0.2,0.3,0.4] ) where every number correspond to a particule in every cycle. 
+You have to enter an Array (```javascript freq = [0.0,0.25,0.5,0.75]``` ) where every number correspond to a particule in every cycle. 
+Example : If you chose a frequency of 2s. The temporal distribution of ```javascript freq ``` will be [0sec, 0.5sec, 1sec, 1.5sec].
 
 
 Another feature is that you could have gates along the link. A gate change the properties of the particule (size, color, ...) 
