@@ -61,7 +61,8 @@ It creates all links and nodes in the page
 var app = Sparkiz.force("#visFrame", 800,500,"#a6cee3")
              .nodes(json.nodes)
              .links(json.links)
-             .create()
+             .create_layout()
+             .create_WEBGL_element()
 
 ```
 At the end of your script, you need to "start" the network. 
@@ -90,6 +91,7 @@ And it will take in count of all you changes you have made on links, nodes and p
 ```javascript
 .roads_mapping("opacity", 1)
 .roads_mapping("color", "#66c2a5")
+.roads_mapping("number_roads", 1 )
 ```
 
 ## Particles
@@ -129,18 +131,23 @@ If you had a velocity of 2. It's really a velocity of ```60px/s * 2 = 120px/s```
 
 Another feature is that you could have gates along the link. A gate change the properties of the particule (size, color, ...) 
 
-Basically, we have defined 10 gates per edges, spaced with equal distance. 
+Basically, we have defined 20 gates per edges, spaced with equal distance. 
 In order to change the color/size on the gate 0 : 
 ```javascript
 .particle_mapping("color_0", 'blue')
 .particle_mapping("size_0", 0)
+.particle_mapping("velocity_0", 1.0)
+.particle_mapping("wiggling_0", 0.0)
+.particle_mapping("opacity_0", 0.0)
 ```
 More generally :
 ```javascript
 .particle_mapping("color_n", 'blue')
 .particle_mapping("size_n", 10)
+.particle_mapping("velocity_n", 1.0)
+.particle_mapping("wiggling_n", 0.0)
 ```
-Where n is the gate number, so from 0 to 10.
+Where n is the gate number, so from 0 to 20.
 
 ## Interaction
 
@@ -165,15 +172,3 @@ Interactions with the link and nodes are possible :
 * Click on node
 * Click on link
 
-
-//////// DOESN'T WORK RIGHT NOW ////////////
-To enable interaction, just add what you want to do : 
-
-```javascript
-.nodes("click",function(d, i) {return ; })
-.nodes("hover",function(d, i) {return ; })
-.nodes("dragdrop", function(d, i) {return ; }))
-
-.links("click",function(d, i) {return ; })
-.links("hover",function(d, i) {return ; })
-```
