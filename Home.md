@@ -55,14 +55,35 @@ var app = Sparkiz.force("#visFrame", 800,500,"#a6cee3")
              .nodes(json.nodes)
              .links(json.links)
 ```
+Then you will need to create the layout, and draw the WEBGL element with : 
+```javascript
+.create_layout()
+.create_WEBGL_element()
+```
 
-It creates all links and nodes in the page
+Which gives you : 
+```javascript
+var app = Sparkiz.force("#visFrame", 800,500,"#a6cee3")
+             .nodes(json.nodes)
+             .links(json.links)
+             .create_layout()
+             .create_WEBGL_element()
+```
+
+You could also manipulate :
+* the edges length based on the data, or according to a single value
+* the number of roads per edges 
+* and the curvature of the links, depending on its value or to a single value 
+
  ```javascript
 var app = Sparkiz.force("#visFrame", 800,500,"#a6cee3")
              .nodes(json.nodes)
              .links(json.links)
-.layout("linkDistance", 200)
+             .layout("linkDistance", 200)
              .create_layout()
+
+             .roads_mapping("number_roads", 1 )
+             .links_mapping("courbure", 10000)
              .create_WEBGL_element()
 
 ```
