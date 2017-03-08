@@ -61,6 +61,7 @@ It creates all links and nodes in the page
 var app = Sparkiz.force("#visFrame", 800,500,"#a6cee3")
              .nodes(json.nodes)
              .links(json.links)
+.layout("linkDistance", 200)
              .create_layout()
              .create_WEBGL_element()
 
