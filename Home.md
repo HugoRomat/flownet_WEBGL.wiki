@@ -125,8 +125,8 @@ The temporal distribution of ```freq ``` will be [0sec, 0.5sec, 1sec, 1.5sec].
 ### Velocity
 
 Velocity correspond to how many times take a particles to travel along the edge ? 
-The initial velocity is 60px/s.
-If you had a velocity of 2. It's really a velocity of ```60px/s * 2 = 120px/s```
+The initial velocity is 12px/s.
+If you had a velocity of 2. It's really a velocity of ```12px/s * 2 = 24px/s```
 
 
 Another feature is that you could have gates along the link. A gate change the properties of the particule (size, color, ...) 
